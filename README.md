@@ -1,0 +1,23 @@
+# ScreenVan
+
+A SwiftUI iPhone and iPad client for viewing and controlling a Mac through
+macOS Screen Sharing. Requires iOS/iPadOS 18 or later.
+
+## Run
+
+1. On the Mac you want to control, enable **System Settings > General >
+   Sharing > Screen Sharing** and allow your Mac account access.
+2. Open `ScreenVan.xcodeproj` in Xcode. Select a development team
+   and, if necessary, change the bundle identifier for your device.
+3. Run on an iPhone or iPad. Add the Mac's hostname or IP address, port
+   (normally 5900), and Mac account username. Select it and enter the Mac
+   account password to connect.
+
+The app saves computer details locally, but does not save passwords. Touch,
+keyboard, and desktop rendering are provided by the MIT-licensed
+[rootshellVNC](https://github.com/kitknox/rootshell-vnc) package. Its
+connection protocol and authentication compatibility depend on the target
+Mac and its configuration. Use a trusted network or VPN; do not expose
+Screen Sharing directly to the internet.
+
+The Xcode project is generated from `project.yml` with `xcodegen generate`.
