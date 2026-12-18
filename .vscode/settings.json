@@ -1,11 +1,11 @@
 {
 	"workbench.colorCustomizations": {
-		"statusBar.background": "#ce7c80",
+		"statusBar.background": "#639bc3",
 		"statusBar.foreground": "#ffffff",
-		"statusBar.inactiveBackground": "#ce7c80",
+		"statusBar.inactiveBackground": "#639bc3",
 		"statusBar.inactiveForeground": "#ffffff",
-		"statusBarItem.hoverBackground": "#ce7c80",
-		"statusBar.debuggingBackground": "#ce7c80",
+		"statusBarItem.hoverBackground": "#639bc3",
+		"statusBar.debuggingBackground": "#639bc3",
 		"statusBar.debuggingForeground": "#ffffff"
 	}
 }

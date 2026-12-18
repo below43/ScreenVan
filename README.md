@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="screenvan-icon.png" alt="ScreenVan app icon" width="160">
+</p>
+
 # ScreenVan
 
 A SwiftUI iPhone and iPad client for viewing and controlling a Mac through
