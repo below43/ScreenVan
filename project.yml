@@ -1,0 +1,51 @@
+name: ScreenVan
+options:
+  bundleIdPrefix: com.screenvan
+  deploymentTarget:
+    iOS: "18.0"
+packages:
+  rootshellVNC:
+    url: https://github.com/kitknox/rootshell-vnc.git
+    exactVersion: 0.1.61
+targets:
+  ScreenVan:
+    type: application
+    platform: iOS
+    sources:
+      - ScreenSharingFree
+    dependencies:
+      - package: rootshellVNC
+        product: rootshellVNC
+    settings:
+      base:
+        PRODUCT_BUNDLE_IDENTIFIER: com.screenvan.app
+        SWIFT_VERSION: "6.0"
+        TARGETED_DEVICE_FAMILY: "1,2"
+        GENERATE_INFOPLIST_FILE: YES
+        INFOPLIST_KEY_CFBundleDisplayName: ScreenVan
+        INFOPLIST_KEY_NSLocalNetworkUsageDescription: Connect to Macs on your local network.
+        INFOPLIST_KEY_UILaunchScreen_Generation: YES
+        INFOPLIST_KEY_UIApplicationSceneManifest_Generation: YES
+        ASSETCATALOG_COMPILER_APPICON_NAME: AppIcon
+        SUPPORTS_MACCATALYST: NO
+  ScreenVanTests:
+    type: bundle.unit-test
+    platform: iOS
+    sources:
+      - ScreenSharingFreeTests
+    dependencies:
+      - target: ScreenVan
+    settings:
+      base:
+        GENERATE_INFOPLIST_FILE: YES
+        PRODUCT_BUNDLE_IDENTIFIER: com.screenvan.tests
+        SWIFT_VERSION: "6.0"
+schemes:
+  ScreenVan:
+    build:
+      targets:
+        ScreenVan: all
+        ScreenVanTests: [test]
+    test:
+      targets:
+        - ScreenVanTests

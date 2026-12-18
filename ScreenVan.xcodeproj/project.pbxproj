@@ -1,0 +1,518 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		2441703643DB0455078C8ACB /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = 1E18D26DEBCF76C05EB5ACB4 /* Assets.xcassets */; };
+		297C95F0192B69A51523B274 /* ComputersView.swift in Sources */ = {isa = PBXBuildFile; fileRef = F0E86B6DA41258DD981B5167 /* ComputersView.swift */; };
+		30D33F724FD4198D05975E81 /* rootshellVNC in Frameworks */ = {isa = PBXBuildFile; productRef = 7854EB84FE318EF162722998 /* rootshellVNC */; };
+		333A4ECDBA4D551A348BD287 /* swift-nio-transport-services-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 03BC14DBEC540FA1B93C1A23 /* swift-nio-transport-services-license.txt */; };
+		3D433C25BB80BC7D8A13B665 /* swift-system-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = F10931DA37034FED2465D096 /* swift-system-license.txt */; };
+		4119CCD0C641B4D46F69716E /* swift-nio-ssl-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 572DDF3F466451B425E5BF06 /* swift-nio-ssl-license.txt */; };
+		4FF9527A95703BEC9F866065 /* rootshell-vnc-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4B949ACFD8EA708CBA8A6E4B /* rootshell-vnc-license.txt */; };
+		6102F4142634EB970D1BA0B7 /* llhttp-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 3655A1C9745D29385EE36B1F /* llhttp-license.txt */; };
+		71C74CB4E5A406BE7ED9C5CE /* Computer.swift in Sources */ = {isa = PBXBuildFile; fileRef = 5575876D20A778C7F5FB3963 /* Computer.swift */; };
+		75DEFC47EDE55CA2FA9AED46 /* AboutView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 92CBAC37927E283361EDFB2B /* AboutView.swift */; };
+		7AECA94851FB889FC997C453 /* swift-atomics-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = F1964CEF4708B34A87B76CBE /* swift-atomics-license.txt */; };
+		8D9BC167AAB6EA51DDE4C52D /* swift-nio-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4EEAA819E2ADEA48850F8CA9 /* swift-nio-license.txt */; };
+		8FF9D79661185A0E60EB315D /* bigint-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 2552703A6F9DD40091CEA9B8 /* bigint-license.txt */; };
+		A0938F70512ACCE83311790A /* swift-collections-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 92529EF5795145ED77FFA3DB /* swift-collections-license.txt */; };
+		B4BBAB3012E7263D9B3080F9 /* ScreenSharingFreeApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = E4B91B6B2B26FE9066BC2131 /* ScreenSharingFreeApp.swift */; };
+		BB188D14A9423CA60FC0364A /* boringssl-license.txt in Resources */ = {isa = PBXBuildFile; fileRef = 9267389E08C30E49B47F0E5E /* boringssl-license.txt */; };
+		C022D14E75F49A08945CDCE7 /* swift-nio-notice.txt in Resources */ = {isa = PBXBuildFile; fileRef = 4EF2DAAF35A1B5CB9E0D81B3 /* swift-nio-notice.txt */; };
+		C60A2249EC34F8433E0D31E1 /* ComputerStoreTests.swift in Sources */ = {isa = PBXBuildFile; fileRef = 8531B2BE17E95EDE7C245912 /* ComputerStoreTests.swift */; };
+		D2E70278ED34475B48270AEF /* swift-nio-ssl-notice.txt in Resources */ = {isa = PBXBuildFile; fileRef = 8AB3267F58620C162069881A /* swift-nio-ssl-notice.txt */; };
+		D74A642A6265B4B97A5D783B /* ConnectView.swift in Sources */ = {isa = PBXBuildFile; fileRef = 0AAB50B434F88523BA27F601 /* ConnectView.swift */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		C2A9A8CC2EE20B34A66D9DAE /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = 61F8BE360F6CAB46F067757E /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 922B69EEEE5830E37E680478;
+			remoteInfo = ScreenVan;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXFileReference section */
+		03BC14DBEC540FA1B93C1A23 /* swift-nio-transport-services-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-nio-transport-services-license.txt"; sourceTree = "<group>"; };
+		0A6526C9B532F3672C2FCA03 /* ScreenVan.app */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.application; path = ScreenVan.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		0AAB50B434F88523BA27F601 /* ConnectView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ConnectView.swift; sourceTree = "<group>"; };
+		1E18D26DEBCF76C05EB5ACB4 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+		2552703A6F9DD40091CEA9B8 /* bigint-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "bigint-license.txt"; sourceTree = "<group>"; };
+		3655A1C9745D29385EE36B1F /* llhttp-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "llhttp-license.txt"; sourceTree = "<group>"; };
+		491298EF14ABFA9DEEAB31E9 /* ScreenVanTests.xctest */ = {isa = PBXFileReference; includeInIndex = 0; lastKnownFileType = wrapper.cfbundle; path = ScreenVanTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		4B949ACFD8EA708CBA8A6E4B /* rootshell-vnc-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "rootshell-vnc-license.txt"; sourceTree = "<group>"; };
+		4EEAA819E2ADEA48850F8CA9 /* swift-nio-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-nio-license.txt"; sourceTree = "<group>"; };
+		4EF2DAAF35A1B5CB9E0D81B3 /* swift-nio-notice.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-nio-notice.txt"; sourceTree = "<group>"; };
+		5575876D20A778C7F5FB3963 /* Computer.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = Computer.swift; sourceTree = "<group>"; };
+		572DDF3F466451B425E5BF06 /* swift-nio-ssl-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-nio-ssl-license.txt"; sourceTree = "<group>"; };
+		8531B2BE17E95EDE7C245912 /* ComputerStoreTests.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputerStoreTests.swift; sourceTree = "<group>"; };
+		8AB3267F58620C162069881A /* swift-nio-ssl-notice.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-nio-ssl-notice.txt"; sourceTree = "<group>"; };
+		92529EF5795145ED77FFA3DB /* swift-collections-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-collections-license.txt"; sourceTree = "<group>"; };
+		9267389E08C30E49B47F0E5E /* boringssl-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "boringssl-license.txt"; sourceTree = "<group>"; };
+		92CBAC37927E283361EDFB2B /* AboutView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AboutView.swift; sourceTree = "<group>"; };
+		E4B91B6B2B26FE9066BC2131 /* ScreenSharingFreeApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ScreenSharingFreeApp.swift; sourceTree = "<group>"; };
+		F0E86B6DA41258DD981B5167 /* ComputersView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ComputersView.swift; sourceTree = "<group>"; };
+		F10931DA37034FED2465D096 /* swift-system-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-system-license.txt"; sourceTree = "<group>"; };
+		F1964CEF4708B34A87B76CBE /* swift-atomics-license.txt */ = {isa = PBXFileReference; lastKnownFileType = text; path = "swift-atomics-license.txt"; sourceTree = "<group>"; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		F1B11A0750F54BD8FC446983 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				30D33F724FD4198D05975E81 /* rootshellVNC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		6BF240C4DDF14916E0B69197 = {
+			isa = PBXGroup;
+			children = (
+				B2DC7111819F5429AA9B27B8 /* ScreenSharingFree */,
+				B5CAB53C1AEE24B844CAA209 /* ScreenSharingFreeTests */,
+				CFD10BE65C96A0D14A574052 /* Products */,
+			);
+			sourceTree = "<group>";
+		};
+		B2DC7111819F5429AA9B27B8 /* ScreenSharingFree */ = {
+			isa = PBXGroup;
+			children = (
+				92CBAC37927E283361EDFB2B /* AboutView.swift */,
+				1E18D26DEBCF76C05EB5ACB4 /* Assets.xcassets */,
+				5575876D20A778C7F5FB3963 /* Computer.swift */,
+				F0E86B6DA41258DD981B5167 /* ComputersView.swift */,
+				0AAB50B434F88523BA27F601 /* ConnectView.swift */,
+				E4B91B6B2B26FE9066BC2131 /* ScreenSharingFreeApp.swift */,
+				F986E82348DD8FFD8A42AF21 /* Licenses */,
+			);
+			path = ScreenSharingFree;
+			sourceTree = "<group>";
+		};
+		B5CAB53C1AEE24B844CAA209 /* ScreenSharingFreeTests */ = {
+			isa = PBXGroup;
+			children = (
+				8531B2BE17E95EDE7C245912 /* ComputerStoreTests.swift */,
+			);
+			path = ScreenSharingFreeTests;
+			sourceTree = "<group>";
+		};
+		CFD10BE65C96A0D14A574052 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				0A6526C9B532F3672C2FCA03 /* ScreenVan.app */,
+				491298EF14ABFA9DEEAB31E9 /* ScreenVanTests.xctest */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+		F986E82348DD8FFD8A42AF21 /* Licenses */ = {
+			isa = PBXGroup;
+			children = (
+				2552703A6F9DD40091CEA9B8 /* bigint-license.txt */,
+				9267389E08C30E49B47F0E5E /* boringssl-license.txt */,
+				3655A1C9745D29385EE36B1F /* llhttp-license.txt */,
+				4B949ACFD8EA708CBA8A6E4B /* rootshell-vnc-license.txt */,
+				F1964CEF4708B34A87B76CBE /* swift-atomics-license.txt */,
+				92529EF5795145ED77FFA3DB /* swift-collections-license.txt */,
+				4EEAA819E2ADEA48850F8CA9 /* swift-nio-license.txt */,
+				4EF2DAAF35A1B5CB9E0D81B3 /* swift-nio-notice.txt */,
+				572DDF3F466451B425E5BF06 /* swift-nio-ssl-license.txt */,
+				8AB3267F58620C162069881A /* swift-nio-ssl-notice.txt */,
+				03BC14DBEC540FA1B93C1A23 /* swift-nio-transport-services-license.txt */,
+				F10931DA37034FED2465D096 /* swift-system-license.txt */,
+			);
+			path = Licenses;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		922B69EEEE5830E37E680478 /* ScreenVan */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 70D93B52A49BAC740AD486EA /* Build configuration list for PBXNativeTarget "ScreenVan" */;
+			buildPhases = (
+				F4A4226CF12F5B344D29C578 /* Sources */,
+				F8153E3C799334A49A6A2918 /* Resources */,
+				F1B11A0750F54BD8FC446983 /* Frameworks */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			name = ScreenVan;
+			packageProductDependencies = (
+				7854EB84FE318EF162722998 /* rootshellVNC */,
+			);
+			productName = ScreenVan;
+			productReference = 0A6526C9B532F3672C2FCA03 /* ScreenVan.app */;
+			productType = "com.apple.product-type.application";
+		};
+		C57B259263A7232C3CC04C08 /* ScreenVanTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 75C3DA4CA4CBCB8DB57EC23F /* Build configuration list for PBXNativeTarget "ScreenVanTests" */;
+			buildPhases = (
+				0A50C04EFFA9762FA67C3DA1 /* Sources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				EB1E77DE8DF169DD06C9DF98 /* PBXTargetDependency */,
+			);
+			name = ScreenVanTests;
+			packageProductDependencies = (
+			);
+			productName = ScreenVanTests;
+			productReference = 491298EF14ABFA9DEEAB31E9 /* ScreenVanTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		61F8BE360F6CAB46F067757E /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = YES;
+				LastUpgradeCheck = 1430;
+				TargetAttributes = {
+				};
+			};
+			buildConfigurationList = CE7973ED8EF3891DBE597FF9 /* Build configuration list for PBXProject "ScreenVan" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				Base,
+				en,
+			);
+			mainGroup = 6BF240C4DDF14916E0B69197;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				BA4315255F4C241E134594B7 /* XCRemoteSwiftPackageReference "rootshell-vnc" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = CFD10BE65C96A0D14A574052 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				922B69EEEE5830E37E680478 /* ScreenVan */,
+				C57B259263A7232C3CC04C08 /* ScreenVanTests */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		F8153E3C799334A49A6A2918 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				2441703643DB0455078C8ACB /* Assets.xcassets in Resources */,
+				8FF9D79661185A0E60EB315D /* bigint-license.txt in Resources */,
+				BB188D14A9423CA60FC0364A /* boringssl-license.txt in Resources */,
+				6102F4142634EB970D1BA0B7 /* llhttp-license.txt in Resources */,
+				4FF9527A95703BEC9F866065 /* rootshell-vnc-license.txt in Resources */,
+				7AECA94851FB889FC997C453 /* swift-atomics-license.txt in Resources */,
+				A0938F70512ACCE83311790A /* swift-collections-license.txt in Resources */,
+				8D9BC167AAB6EA51DDE4C52D /* swift-nio-license.txt in Resources */,
+				C022D14E75F49A08945CDCE7 /* swift-nio-notice.txt in Resources */,
+				4119CCD0C641B4D46F69716E /* swift-nio-ssl-license.txt in Resources */,
+				D2E70278ED34475B48270AEF /* swift-nio-ssl-notice.txt in Resources */,
+				333A4ECDBA4D551A348BD287 /* swift-nio-transport-services-license.txt in Resources */,
+				3D433C25BB80BC7D8A13B665 /* swift-system-license.txt in Resources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		0A50C04EFFA9762FA67C3DA1 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				C60A2249EC34F8433E0D31E1 /* ComputerStoreTests.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		F4A4226CF12F5B344D29C578 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				75DEFC47EDE55CA2FA9AED46 /* AboutView.swift in Sources */,
+				71C74CB4E5A406BE7ED9C5CE /* Computer.swift in Sources */,
+				297C95F0192B69A51523B274 /* ComputersView.swift in Sources */,
+				D74A642A6265B4B97A5D783B /* ConnectView.swift in Sources */,
+				B4BBAB3012E7263D9B3080F9 /* ScreenSharingFreeApp.swift in Sources */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		EB1E77DE8DF169DD06C9DF98 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = 922B69EEEE5830E37E680478 /* ScreenVan */;
+			targetProxy = C2A9A8CC2EE20B34A66D9DAE /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		07E3A6B24657D07F8C8ED25D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenVan;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to Macs on your local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenvan.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Release;
+		};
+		6A574919FDF9E6C0C995BEF7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_IDENTITY = "iPhone Developer";
+				GENERATE_INFOPLIST_FILE = YES;
+				INFOPLIST_KEY_CFBundleDisplayName = ScreenVan;
+				INFOPLIST_KEY_NSLocalNetworkUsageDescription = "Connect to Macs on your local network.";
+				INFOPLIST_KEY_UIApplicationSceneManifest_Generation = YES;
+				INFOPLIST_KEY_UILaunchScreen_Generation = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenvan.app;
+				SDKROOT = iphoneos;
+				SUPPORTS_MACCATALYST = NO;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		8FABC15FFE1D4FF07DA2E32D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = NO;
+				MTL_FAST_MATH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				SWIFT_OPTIMIZATION_LEVEL = "-O";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Release;
+		};
+		E210CFC8233F64EC88C1E7C5 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenvan.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ScreenVan.app/ScreenVan";
+			};
+			name = Release;
+		};
+		E4C6D8CDCEF23731B0B45EB7 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				GENERATE_INFOPLIST_FILE = YES;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@loader_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = com.screenvan.tests;
+				SDKROOT = iphoneos;
+				SWIFT_VERSION = 6.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/ScreenVan.app/ScreenVan";
+			};
+			name = Debug;
+		};
+		E9DF5B0B0BEE8960CF4A8346 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ANALYZER_NONNULL = YES;
+				CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+				CLANG_CXX_LANGUAGE_STANDARD = "gnu++14";
+				CLANG_CXX_LIBRARY = "libc++";
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				CLANG_ENABLE_OBJC_WEAK = YES;
+				CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+				CLANG_WARN_BOOL_CONVERSION = YES;
+				CLANG_WARN_COMMA = YES;
+				CLANG_WARN_CONSTANT_CONVERSION = YES;
+				CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+				CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+				CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+				CLANG_WARN_EMPTY_BODY = YES;
+				CLANG_WARN_ENUM_CONVERSION = YES;
+				CLANG_WARN_INFINITE_RECURSION = YES;
+				CLANG_WARN_INT_CONVERSION = YES;
+				CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+				CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+				CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+				CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+				CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+				CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+				CLANG_WARN_STRICT_PROTOTYPES = YES;
+				CLANG_WARN_SUSPICIOUS_MOVE = YES;
+				CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+				CLANG_WARN_UNREACHABLE_CODE = YES;
+				CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				GCC_C_LANGUAGE_STANDARD = gnu11;
+				GCC_DYNAMIC_NO_PIC = NO;
+				GCC_NO_COMMON_BLOCKS = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				GCC_PREPROCESSOR_DEFINITIONS = (
+					"$(inherited)",
+					"DEBUG=1",
+				);
+				GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+				GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+				GCC_WARN_UNDECLARED_SELECTOR = YES;
+				GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+				GCC_WARN_UNUSED_FUNCTION = YES;
+				GCC_WARN_UNUSED_VARIABLE = YES;
+				IPHONEOS_DEPLOYMENT_TARGET = 18.0;
+				MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+				MTL_FAST_MATH = YES;
+				ONLY_ACTIVE_ARCH = YES;
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+				SWIFT_VERSION = 5.0;
+			};
+			name = Debug;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		70D93B52A49BAC740AD486EA /* Build configuration list for PBXNativeTarget "ScreenVan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				6A574919FDF9E6C0C995BEF7 /* Debug */,
+				07E3A6B24657D07F8C8ED25D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		75C3DA4CA4CBCB8DB57EC23F /* Build configuration list for PBXNativeTarget "ScreenVanTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E4C6D8CDCEF23731B0B45EB7 /* Debug */,
+				E210CFC8233F64EC88C1E7C5 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+		CE7973ED8EF3891DBE597FF9 /* Build configuration list for PBXProject "ScreenVan" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				E9DF5B0B0BEE8960CF4A8346 /* Debug */,
+				8FABC15FFE1D4FF07DA2E32D /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Debug;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		BA4315255F4C241E134594B7 /* XCRemoteSwiftPackageReference "rootshell-vnc" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/kitknox/rootshell-vnc.git";
+			requirement = {
+				kind = exactVersion;
+				version = 0.1.61;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		7854EB84FE318EF162722998 /* rootshellVNC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = BA4315255F4C241E134594B7 /* XCRemoteSwiftPackageReference "rootshell-vnc" */;
+			productName = rootshellVNC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = 61F8BE360F6CAB46F067757E /* Project object */;
+}

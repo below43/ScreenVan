@@ -20,4 +20,7 @@ connection protocol and authentication compatibility depend on the target
 Mac and its configuration. Use a trusted network or VPN; do not expose
 Screen Sharing directly to the internet.
 
+Tap the info button in the app to view bundled open-source licenses and notices.
+Review the notices when updating dependencies or preparing a release.
+
 The Xcode project is generated from `project.yml` with `xcodegen generate`.
