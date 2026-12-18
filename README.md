@@ -23,4 +23,9 @@ Screen Sharing directly to the internet.
 Tap the info button in the app to view bundled open-source licenses and notices.
 Review the notices when updating dependencies or preparing a release.
 
+## License
+
+ScreenVan is released under the [MIT License](LICENSE). Third-party licenses
+are listed in `ScreenSharingFree/Licenses` and in the app's About screen.
+
 The Xcode project is generated from `project.yml` with `xcodegen generate`.
