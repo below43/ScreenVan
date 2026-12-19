@@ -3,8 +3,12 @@ import rootshellVNC
 
 struct ConnectView: View {
     let computer: Computer
+    @Environment(\.displayScale) private var displayScale
     @State private var session = VNCSession(configuration: VNCConfiguration(videoQualityMode: .standard))
+    @State private var keyboardCapture = VNCKeyboardCapture()
     @State private var password = ""
+    @State private var matchDeviceDisplay = true
+    @State private var displaySize: CGSize = .zero
     @State private var connecting = false
     @State private var showingDesktop = false
     @State private var errorMessage: String?
@@ -23,6 +27,12 @@ struct ConnectView: View {
                 Text("Your password is not saved by this app.")
                     .font(.footnote)
                     .foregroundStyle(.secondary)
+            }
+            Section {
+                Toggle("Match Device Display", isOn: $matchDeviceDisplay)
+                    .disabled(connecting)
+            } footer: {
+                Text("Requests a virtual display sized to this device on supported Macs. Turn off to switch between the Mac's physical displays.")
             }
             if let errorMessage {
                 Section {
@@ -47,21 +57,44 @@ struct ConnectView: View {
                 .disabled(connecting || password.isEmpty)
             }
         }
+        .background {
+            GeometryReader { geometry in
+                Color.clear
+                    .onAppear { displaySize = geometry.size }
+                    .onChange(of: geometry.size) { _, size in displaySize = size }
+            }
+            .ignoresSafeArea(.keyboard)
+        }
         .navigationTitle(computer.name)
         .navigationBarTitleDisplayMode(.inline)
         .fullScreenCover(isPresented: $showingDesktop, onDismiss: disconnect) {
-            NavigationStack {
-                RemoteDesktopView(session: session)
-                    .navigationTitle(computer.name)
-                    .navigationBarTitleDisplayMode(.inline)
-                    .toolbar {
-                        ToolbarItem(placement: .topBarTrailing) {
-                            Button("Disconnect") {
-                                showingDesktop = false
-                            }
+            RemoteDesktopView(
+                session: session,
+                keyboardCapture: keyboardCapture,
+                hudMenuExtras: VNCHUDMenuExtras(display: {
+                    RemoteDisplayMenu(session: session)
+                })
+            )
+                .overlay(alignment: .topTrailing) {
+                    if keyboardCapture.softwareKeyboardRequested {
+                        Button {
+                            keyboardCapture.softwareKeyboardRequested = false
+                        } label: {
+                            Image(systemName: "keyboard.chevron.compact.down")
+                                .frame(width: 44, height: 44)
+                                .background(.regularMaterial, in: Circle())
                         }
+                        .accessibilityLabel("Hide Keyboard")
+                        .padding()
                     }
-            }
+                }
+                .onAppear {
+                    session.userDisconnectHandler = { showingDesktop = false }
+                }
+                .onDisappear {
+                    session.userDisconnectHandler = nil
+                    keyboardCapture.softwareKeyboardRequested = false
+                }
         }
         .onChange(of: session.connectionState) { _, state in
             if case .failed(let reason) = state {
@@ -78,6 +111,10 @@ struct ConnectView: View {
         guard !connecting, !password.isEmpty else { return }
         errorMessage = nil
         connecting = true
+        session.configuration.displaySizingMode = matchDeviceDisplay ? .matchClient : .remoteDisplay
+        if matchDeviceDisplay {
+            session.updateRemoteDisplaySize(viewSize: displaySize, displayScale: displayScale)
+        }
         let credentials = VNCCredentials(
             host: computer.host,
             port: computer.port,
@@ -98,6 +135,7 @@ struct ConnectView: View {
                 errorMessage = error.localizedDescription
             }
         }
+
     }
 
     private func disconnect() {
@@ -106,5 +144,39 @@ struct ConnectView: View {
         connecting = false
         password = ""
         session.disconnect()
+    }
+
+    private struct RemoteDisplayMenu: View {
+        let session: VNCSession
+        @State private var showingSwitchError = false
+
+        var body: some View {
+            if session.configuration.displaySizingMode == .remoteDisplay {
+                Menu {
+                    ForEach(Array(session.remoteDisplays.enumerated()), id: \.element.id) { index, display in
+                        Button {
+                            if !session.selectRemoteDisplay(id: display.id) {
+                                showingSwitchError = true
+                            }
+                        } label: {
+                            if display.id == session.selectedRemoteDisplayID {
+                                Label("Display \(index + 1)", systemImage: "checkmark")
+                            } else {
+                                Text("Display \(index + 1)")
+                            }
+                        }
+                        .disabled(display.id == session.selectedRemoteDisplayID)
+                    }
+                } label: {
+                    Label("Switch Display", systemImage: "display")
+                }
+                .disabled(!session.canSelectRemoteDisplay)
+                .alert("Couldn't Switch Display", isPresented: $showingSwitchError) {
+                    Button("OK", role: .cancel) {}
+                } message: {
+                    Text("The display is no longer available. Try again.")
+                }
+            }
+        }
     }
 }

@@ -18,7 +18,7 @@ targets:
         product: rootshellVNC
     settings:
       base:
-        PRODUCT_BUNDLE_IDENTIFIER: com.screenvan.app
+        PRODUCT_BUNDLE_IDENTIFIER: nz.waka.screenvan
         SWIFT_VERSION: "6.0"
         TARGETED_DEVICE_FAMILY: "1,2"
         GENERATE_INFOPLIST_FILE: YES

@@ -17,6 +17,12 @@ macOS Screen Sharing. Requires iOS/iPadOS 18 or later.
    (normally 5900), and Mac account username. Select it and enter the Mac
    account password to connect.
 
+ScreenVan requests a virtual display sized to your device by default on
+supported Macs. Turn off **Match Device Display** before connecting to use the
+Mac's existing display instead. When the Mac reports multiple displays, use
+**Display > Switch Display** in the remote session's menu to switch between
+them. Physical-display switching is unavailable in virtual-display mode.
+
 The app saves computer details locally, but does not save passwords. Touch,
 keyboard, and desktop rendering are provided by the MIT-licensed
 [rootshellVNC](https://github.com/kitknox/rootshell-vnc) package. Its
